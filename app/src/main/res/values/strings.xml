@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Kho Thực Phẩm</string>
+    <string name="nav_overview">Tổng quan</string>
+    <string name="nav_inventory">Kho &amp; Định mức</string>
+    <string name="nav_orders">Đặt &amp; Nhận</string>
+    <string name="nav_ledger">Xuất &amp; Sổ kho</string>
+    <string name="hero_banner_desc">Kho lưu trữ thực phẩm tươi sạch</string>
+    <string name="empty_pantry_desc">Kho thực phẩm chưa có mặt hàng</string>
+</resources>

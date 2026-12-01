@@ -1,0 +1,6 @@
+{
+  "name": "Kho Thực Phẩm",
+  "description": "Công cụ quản lý hàng hoá thực phẩm khép kín từ đặt hàng, nhận hàng, xuất sử dụng đến kiểm soát tồn kho và định mức tối thiểu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
